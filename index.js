@@ -16,3 +16,13 @@ function checkPrime(num) {
 
 checkPrime(5);   // Prime
 checkPrime(10);  // Not prime
+  
+function checkEvenOdd(num) {
+    if (num % 2 === 0) {
+        console.log(num + " is an even number");
+    } else {
+        console.log(num + " is an odd number");
+    }   
+}
+checkEvenOdd(4);  // Even
+checkEvenOdd(7);  // Odd
